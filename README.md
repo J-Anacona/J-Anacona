@@ -49,3 +49,6 @@
 </div>
 
 <img src="https://raw.githubusercontent.com/J-Anacona/J-Anacona/snake-output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/J-Anacona/J-Anacona/snake-output/snake.svg" alt="Snake animation" />
+
+<p align="center"><i>Si sigues aquí, o eres reclutador o tienes mucho tiempo libre. Ambas opciones me sirven.</i></p>
