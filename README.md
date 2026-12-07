@@ -1,6 +1,6 @@
 <h2 align="left">Hey, I'm John!</h2>
 
-<i>Bienvenido. Aquí se viene a ver talento, no a pedir milagros.</i>
+<i>Bienvenido. Te invitaría a pasar, pero ya estás adentro.</i>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=J-Anacona&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
